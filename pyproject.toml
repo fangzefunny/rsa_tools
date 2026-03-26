@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rsa-tools-local"
+version = "0.1.0"
+description = "Local utilities for fMRI RSA (not published to PyPI)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "nibabel==5.3.2",
+  "nilearn==0.12.0",
+  "numpy==2.3.1",
+  "pingouin==0.5.4",
+  "scikit_learn==1.7.0",
+  "scipy==1.16.0",
+  "tqdm==4.66.5",
+  "scikit-image",
+]
+
+[tool.setuptools]
+packages = ["rsa_tools", "rsa_tools.scripts"]
+
