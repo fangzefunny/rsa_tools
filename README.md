@@ -15,7 +15,7 @@ python -m pip install "git+https://github.com/fangzefunny/rsa_tools.git"
 Optional: pin a branch or tag:
 
 ```bash
-python -m pip install "git+https://github.com/fangzefunny/rsa_tools.git@main"
+python -m pip install "git+https://github.com/fangzefunny/rsa_tools.git"
 ```
 
 **From a local clone** (non-editable):
